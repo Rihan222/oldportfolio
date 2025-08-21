@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rihan - Frontend Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="code (1).png" type="image/png">
+</head>
+<body class="dark-mode">
+    <!-- Fixed Navbar -->
+    <nav class="navbar blur-bg dark:bg-opacity-70 light:bg-opacity-70 shadow-lg">
+        <div class="container mx-auto px-4 py-3">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center">
+                    <div class="logo">
+                        <span class="font-mono">RH</span>
+                    </div>
+                </div>
+                
+                <div class="hidden md:flex space-x-8 rtl:space-x-reverse">
+                    <a href="#about" class="nav-link en">About</a>
+                    <a href="#about" class="nav-link ar">نبذة عني</a>
+                    <a href="#projects" class="nav-link en">Projects</a>
+                    <a href="#projects" class="nav-link ar">المشاريع</a>
+                    <a href="#skills" class="nav-link en">Skills</a>
+                    <a href="#skills" class="nav-link ar">المهارات</a>
+                    <a href="#contact" class="nav-link en">Contact</a>
+                    <a href="#contact" class="nav-link ar">اتصل بي</a>
+                </div>
+                
+                <div class="flex items-center space-x-4 rtl:space-x-reverse">
+                    <div class="lang-toggle" id="langToggle">
+                        <span class="en">US / AR</span>
+                        <span class="ar">AR / US</span>
+                    </div>
+                    <div class="theme-toggle" id="themeToggle">
+                        <i class="fas fa-moon text-xl"></i>
+                    </div>
+                    <div class="md:hidden menu-btn" id="mobileMenuBtn">
+                        <i class="fas fa-bars text-xl"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="mobile-menu fixed top-0 right-0 h-full w-64 blur-bg p-8 z-50 hidden ">
+        <div class="flex justify-end mb-8 rtl:justify-start">
+            <div class="menu-btn">
+                <i class="fas fa-times text-xl" id="closeMenu"></i>
+            </div>
+        </div>
+        <div class="flex flex-col space-y-6 items-center text-center ">
+            <a href="#about" class="nav-link en">About</a>
+            <a href="#about" class="nav-link ar">نبذة عني</a>
+            <a href="#projects" class="nav-link en">Projects</a>
+            <a href="#projects" class="nav-link ar">المشاريع</a>
+            <a href="#skills" class="nav-link en">Skills</a>
+            <a href="#skills" class="nav-link ar">المهارات</a>
+            <a href="#contact" class="nav-link en">Contact</a>
+            <a href="#contact" class="nav-link ar">اتصل بي</a>
+        </div>
+    </div>
+    
+    <div class="container mx-auto px-4 py-8 mt-20">
+        <!-- Hero Section -->
+        <section class="py-20 text-center">
+            <div class="max-w-3xl mx-auto">
+                <h1 class="text-5xl md:text-6xl font-bold main-heading gradient-text en">Hi, I'm Rihan</h1>
+                <h1 class="text-5xl md:text-6xl font-bold main-heading gradient-text ar">مرحباً، أنا ريحان</h1>
+                <p class="text-xl mb-10 opacity-90 en">Where Code Meets Beauty</p>
+                <p class="text-xl mb-10 opacity-90 ar">حيث يلتقي الكود بالجمال</p>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <a href="#projects" class="px-8 py-3 rounded-full gradient-bg text-white font-medium hover:opacity-90 transform hover:scale-105 en">View My Work</a>
+                    <a href="#projects" class="px-8 py-3 rounded-full gradient-bg text-white font-medium hover:opacity-90 transform hover:scale-105 ar">عرض أعمالي</a>
+                    <a href="#contact" class="px-8 py-3 rounded-full border-2 border-current font-medium hover:border-green-500 hover:text-green-500 en">Get In Touch</a>
+                    <a href="#contact" class="px-8 py-3 rounded-full border-2 border-current font-medium hover:border-green-500 hover:text-green-500 ar">تواصل معي</a>
+                </div>
+            </div>
+        </section>
+        
+        <!-- About Section -->
+        <section id="about" class="py-20">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl font-bold mb-10 gradient-text text-center section-heading en">About Me</h2>
+                <h2 class="text-3xl font-bold mb-10 gradient-text text-center section-heading ar">نبذة عني</h2>
+                <div class="flex flex-col md:flex-row gap-10 items-center">
+                    <div class="w-full md:w-1/3">
+                        <div class="aspect-square  overflow-hidden mx-auto profile-image" style="max-width: 250px;">
+                            <img src="ana.svg" alt="Profile" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                    <div class="w-full md:w-2/3">
+                        <div class="en">
+                            <p class="mb-4">Hello! I'm Rihan, a passionate Frontend Developer with a strong foundation in modern web development.
+I specialize in:</p>
+                            <p class="mb-4">. HTML & CSS – for building clean, accessible, and responsive layouts <br>
+
+. JavaScript – for adding interactivity and dynamic behavior <br>
+
+. React.js – for creating fast and scalable single-page applications <br>
+
+. Tailwind CSS – for crafting beautiful UIs with utility-first styling <br>
+
+. APIs – for integrating backend services and building real-world applications</p>
+                            <p class="mb-6">I enjoy turning ideas into interactive, user-friendly experiences. Whether I’m working on a small component or a full-scale web app, I always aim for clean code and great performance.
+
+When I'm not coding, you'll probably find me exploring new tools or reading about the latest trends in web development.</p>
+                        </div>
+                        <div class="ar">
+                            <p class="mb-4">مرحبًا! أنا ريحان، مطور واجهات أمامية (Frontend Developer) شغوف بتقنيات الويب الحديثة.
+أمتلك خبرة في:
+</p>
+                            <p class="mb-4">
+HTML و CSS: لتصميم صفحات متجاوبة وسهلة الاستخدام
+<br>
+JavaScript: لإضافة التفاعلية والحيوية للمواقع
+<br>
+React.js: لبناء تطبيقات ويب سريعة وقابلة للتوسع
+<br>
+Tailwind CSS: لتصميم واجهات أنيقة باستخدام أسلوب utility-first
+<br>
+استهلاك الـ APIs: لربط الواجهات الأمامية بالخدمات الخلفية
+</p>
+                            <p class="mb-6">
+هدفي هو تحويل الأفكار إلى تجارب مستخدم سلسة وعملية، مع كتابة كود نظيف وتحقيق أفضل أداء ممكن.
+أحب دائمًا تعلم تقنيات جديدة وتجربة أدوات حديثة في عالم تطوير الويب.
+</p>
+                        </div>
+                        <div class="flex space-x-4">
+                            <a href="https://github.com/Rihan222" class="text-xl hover:text-green-500"><i class="fab fa-github"></i></a>
+                            <a href="https://www.linkedin.com/in/rihan-hadla-59b8ba332/" class="text-xl hover:text-green-500"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" class="text-xl hover:text-green-500"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Projects Section -->
+        <section id="projects" class="py-20">
+            <div class="max-w-6xl mx-auto">
+                <h2 class="text-3xl font-bold mb-10 gradient-text text-center section-heading en">Featured Projects</h2>
+                <h2 class="text-3xl font-bold mb-10 gradient-text text-center section-heading ar">المشاريع المميزة</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Project 1 -->
+                    <div class="project-card rounded-xl overflow-hidden blur-bg p-6">
+                        <div class="project-image-container rounded-lg overflow-hidden mb-4">
+                            <!-- <img src="project1.png" alt="E-commerce Platform" class="project-image"> -->
+                            <img src="project1.png" alt="E-commerce Platform" class="project-image">
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2 en">E-commerce Platform</h3>
+                        <h3 class="text-xl font-semibold mb-2 ar">منصة تجارة إلكترونية</h3>
+                        <p class="mb-4 opacity-80 en">A full-featured online store with product management, cart functionality, and payment processing.</p>
+                        <p class="mb-4 opacity-80 ar">متجر إلكتروني متكامل مع إدارة المنتجات، وظائف سلة التسوق، ومعالجة الدفع.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 rounded-full text-xs gradient-bg text-white">React</span>
+                            <span class="px-3 py-1 rounded-full text-xs gradient-bg text-white">Tailwind CSS</span>
+                            <span class="px-3 py-1 rounded-full text-xs gradient-bg text-white">JavaScript</span>
+                        </div>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-sm font-medium hover:text-green-500 flex items-center en">
+                                <i class="fas fa-code mr-2"></i> View Code
+                            </a>
+                            <a href="#" class="text-sm font-medium hover:text-green-500 flex items-center ar">
+                                <i class="fas fa-code mr-2"></i> عرض الكود
+                            </a>
+                            <a href="#" class="text-sm font-medium hover:text-green-500 flex items-center en">
+                                <i class="fas fa-external-link-alt mr-2"></i> Live Demo
+                            </a>
+                            <a href="#" class="text-sm font-medium hover:text-green-500 flex items-center ar">
+                                <i class="fas fa-external-link-alt mr-2"></i> عرض المشروع
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 2 -->
+                    <div class="project-card rounded-xl overflow-hidden blur-bg p-6">
+                        <div class="project-image-container rounded-lg overflow-hidden mb-4">
+                            <!-- <img src="project2.png" alt="Task Management App" class="project-image"> -->
+                            <img src="Coming Soon.png" alt="Task Management App" class="project-image">
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2 en">Task Management App</h3>
+                        <h3 class="text-xl font-semibold mb-2 ar">تطبيق إدارة المهام</h3>
+                        <p class="mb-4 opacity-80 en">A collaborative task manager with real-time updates, notifications, and team workspaces.</p>
+                        <p class="mb-4 opacity-80 ar">مدير مهام تعاوني مع تحديثات في الوقت الفعلي، وإشعارات، ومساحات عمل للفريق.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 rounded-full text-xs gradient-bg text-white">React</span>
+                            <span class="px-3 py-1 rounded-full text-xs gradient-bg text-white">CSS</span>
+                            <span class="px-3 py-1 rounded-full text-xs gradient-bg text-white">JavaScript</span>
+                        </div>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-sm font-medium hover:text-green-500 flex items-center en">
+                                <i class="fas fa-code mr-2"></i> View Code
+                            </a>
+                            <a href="#" class="text-sm font-medium hover:text-green-500 flex items-center ar">
+                                <i class="fas fa-code mr-2"></i> عرض الكود
+                            </a>
+                            <a href="#" class="text-sm font-medium hover:text-green-500 flex items-center en">
+                                <i class="fas fa-external-link-alt mr-2"></i> Live Demo
+                            </a>
+                            <a href="#" class="text-sm font-medium hover:text-green-500 flex items-center ar">
+                                <i class="fas fa-external-link-alt mr-2"></i> عرض المشروع
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 3 -->
+                    <div class="project-card rounded-xl overflow-hidden blur-bg p-6">
+                        <div class="project-image-container rounded-lg overflow-hidden mb-4">
+                            <!-- <img src="project3.png" alt="Personal Website" class="project-image"> -->
+                            <img src="Coming Soon.png" alt="Personal Website" class="project-image">
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2 en">Personal Website</h3>
+                        <h3 class="text-xl font-semibold mb-2 ar">موقع شخصي</h3>
+                        <p class="mb-4 opacity-80 en">A professional personal website with responsive design and beautiful animations.</p>
+                        <p class="mb-4 opacity-80 ar">موقع شخصي احترافي مع تصميم متجاوب وتأثيرات حركية جميلة.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 rounded-full text-xs gradient-bg text-white">HTML</span>
+                            <span class="px-3 py-1 rounded-full text-xs gradient-bg text-white">CSS</span>
+                            <span class="px-3 py-1 rounded-full text-xs gradient-bg text-white">JavaScript</span>
+                        </div>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-sm font-medium hover:text-green-500 flex items-center en">
+                                <i class="fas fa-code mr-2"></i> View Code
+                            </a>
+                            <a href="#" class="text-sm font-medium hover:text-green-500 flex items-center ar">
+                                <i class="fas fa-code mr-2"></i> عرض الكود
+                            </a>
+                            <a href="#" class="text-sm font-medium hover:text-green-500 flex items-center en">
+                                <i class="fas fa-external-link-alt mr-2"></i> Live Demo
+                            </a>
+                            <a href="#" class="text-sm font-medium hover:text-green-500 flex items-center ar">
+                                <i class="fas fa-external-link-alt mr-2"></i> عرض المشروع
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!-- <div class="text-center mt-12">
+                    <a href="#" class="px-8 py-3 rounded-full border-2 border-current font-medium hover:border-green-500 hover:text-green-500 en">View All Projects</a>
+                    <a href="#" class="px-8 py-3 rounded-full border-2 border-current font-medium hover:border-green-500 hover:text-green-500 ar">عرض جميع المشاريع</a>
+                </div> -->
+            </div>
+        </section>
+        
+        <!-- Skills Section -->
+        <section id="skills" class="py-20">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl font-bold mb-10 gradient-text text-center section-heading en">Skills & Technologies</h2>
+                <h2 class="text-3xl font-bold mb-10 gradient-text text-center section-heading ar">المهارات والتقنيات</h2>
+                <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-8 text-center">
+                    <div class="skill-icon">
+                        <i class="fab fa-html5 text-4xl mb-2"></i>
+                        <p>HTML5</p>
+                    </div>
+                    <div class="skill-icon">
+                        <i class="fab fa-css3-alt text-4xl mb-2"></i>
+                        <p>CSS3</p>
+                    </div>
+                    <div class="skill-icon">
+                        <i class="fab fa-js text-4xl mb-2"></i>
+                        <p>JavaScript</p>
+                    </div>
+                    <div class="skill-icon">
+                        <i class="fab fa-react text-4xl mb-2"></i>
+                        <p>React.js</p>
+                    </div>
+                    <div class="skill-icon">
+                        <i class="fab fa-css3 text-4xl mb-2"></i>
+                        <p>Tailwind CSS</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Contact Section -->
+        <section id="contact" class="py-20">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl font-bold mb-10 gradient-text text-center section-heading en">Get In Touch</h2>
+                <h2 class="text-3xl font-bold mb-10 gradient-text text-center section-heading ar">تواصل معي</h2>
+                <div class="blur-bg rounded-xl p-8">
+                    <form id="contactForm" action="https://formspree.io/f/xanjqzyr" method="POST" class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="name" class="block mb-2 font-medium en">Name</label>
+                                <label for="name" class="block mb-2 font-medium ar">الاسم</label>
+                                <input type="text" id="name" name="name" class="form-input w-full px-4 py-3 rounded-lg" required>
+                            </div>
+                            <div>
+                                <label for="email" class="block mb-2 font-medium en">Email</label>
+                                <label for="email" class="block mb-2 font-medium ar">البريد الإلكتروني</label>
+                                <input type="email" id="email" name="email" class="form-input w-full px-4 py-3 rounded-lg" required>
+                            </div>
+                        </div>
+                        <div>
+                            <label for="subject" class="block mb-2 font-medium en">Subject</label>
+                            <label for="subject" class="block mb-2 font-medium ar">الموضوع</label>
+                            <input type="text" id="subject" name="subject" class="form-input w-full px-4 py-3 rounded-lg" required>
+                        </div>
+                        <div>
+                            <label for="message" class="block mb-2 font-medium en">Message</label>
+                            <label for="message" class="block mb-2 font-medium ar">الرسالة</label>
+                            <textarea id="message" name="message" rows="5" class="form-input w-full px-4 py-3 rounded-lg" required></textarea>
+                        </div>
+                        <div class="text-center">
+                            <button type="submit" class="px-8 py-3 rounded-full gradient-bg text-white font-medium hover:opacity-90 transform hover:scale-105 en">Send Message</button>
+                            <button type="submit" class="px-8 py-3 rounded-full gradient-bg text-white font-medium hover:opacity-90 transform hover:scale-105 ar">إرسال الرسالة</button>
+                        </div>
+                    </form>
+                </div>
+                <div class="mt-12 text-center">
+                    <p class="mb-4 en">Or reach out directly:</p>
+                    <p class="mb-4 ar">أو تواصل معي مباشرة:</p>
+                    <div class="flex justify-center space-x-6">
+                        <a href="mailto:rihanhadla@gmail.com" class="flex items-center hover:text-green-500 en">
+                            <i class="fas fa-envelope mr-2"></i> rihanhadla@gmail.com
+                        </a>
+                        <a href="mailto:rihanhadla@gmail.com" class="flex items-center hover:text-green-500 ar">
+                            <i class="fas fa-envelope mr-2"></i> rihanhadla@gmail.com
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Footer -->
+        <footer class="py-8 text-center">
+            <div class="max-w-4xl mx-auto">
+                <div class="flex justify-center space-x-6 mb-6">
+                    <a href="https://github.com/Rihan222" class="text-xl hover:text-green-500"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/rihan-hadla-59b8ba332/" class="text-xl hover:text-green-500"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="text-xl hover:text-green-500"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-xl hover:text-green-500"><i class="fab fa-instagram"></i></a>
+                </div>
+                <p class="en">© 2023 Rihan. All rights reserved.</p>
+                <p class="ar">© 2023 ريحان. جميع الحقوق محفوظة.</p>
+            </div>
+        </footer>
+    </div>
+    
+    <script src="index.js"></script>
+   
+</body>
+</html>
